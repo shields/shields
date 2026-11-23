@@ -13,6 +13,8 @@ great.
 
 - **[GitCalVer](https://gitcalver.org)**: Generate version numbers based only on
   repo state
+- **[Typeface/Off](https://typefaceoff.com)**: macOS typeface comparison
+  workbench
 
 ## CLI tools
 
