@@ -18,8 +18,6 @@ great.
 
 ## CLI tools
 
-- **[dotfiles](https://github.com/shields/dotfiles)**: Setup for interactive
-  environments on macOS and Linux
 - **[freshl](https://github.com/shields/freshl)**: `ls(1)` replacement with Git
   awareness
 - **[ghist](https://github.com/shields/ghist)**: `git log` replacement
