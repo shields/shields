@@ -22,24 +22,32 @@ great.
   environments on macOS and Linux
 - **[freshl](https://github.com/shields/freshl)**: `ls(1)` replacement with Git
   awareness
+- **[ghist](https://github.com/shields/ghist)**: `git log` replacement
 - **[git-prompt-watcher](https://github.com/shields/git-prompt-watcher)**: Oh My
   Zsh plugin that refreshes your prompt when Git status changes
-- **[ghist](https://github.com/shields/ghist)**: `git log` replacement
 
 ## Other tools
 
-- **[lgtmcp](https://github.com/shields/lgtmcp)**: MCP server for AI-powered
-  code review
-- **[mink-lasso](https://github.com/shields/mink-lasso)**: Transfer files to
-  Masso CNC machines
+- **[cog](https://github.com/shields/cog)**: Disposable VMs for running coding
+  agents without permission prompts, with credentials kept outside the VM
+- **[crumpets](https://github.com/shields/crumpets)**: macOS and iPad app for
+  the Torch Bearer Y2 spectrometer
+- **[mink-lasso](https://github.com/shields/mink-lasso)**: Watch a folder and
+  upload G-code to Masso G3 CNC controllers
+- **[mjwsd05ctl](https://github.com/shields/mjwsd05ctl)**: CLI for flashing,
+  configuring, and reading Xiaomi MJWSD05MMC thermometers
+- **[mute-on-lock](https://github.com/shields/mute-on-lock)**: Mute a Mac's
+  speakers, but not headphones, when the screen locks
 - **[raycast-charp](https://github.com/shields/raycast-charp)**: Raycast
   extension for searching and inserting Unicode characters
 - **[right-answers](https://github.com/shields/right-answers)**: Cross-project
   coding conventions and best practices, mostly for agents
-- **[unifi-sync](https://github.com/shields/unifi-sync)**: Manage UniFi
-  configuration as JSON, without Terraform
+- **[siri-ax](https://github.com/shields/siri-ax)**: Ask Siri from the command
+  line, for scripts and agents
 - **[trackage](https://github.com/shields/trackage)**: CLI for tracking physical
   package shipments
+- **[unifi-sync](https://github.com/shields/unifi-sync)**: Manage UniFi
+  configuration as JSON, without Terraform
 
 ## MQTT-centric home automation
 
@@ -50,12 +58,16 @@ microservices? (This is a rhetorical question.)
   bridge
 - **[rockville](https://github.com/shields/rockville)**: Minimal
   Roborock-to-MQTT bridge
-- **[tucson](https://github.com/shields/tucson)**: Minimal Tuya-to-MQTT bridge
+- **[tucson](https://github.com/shields/tucson)**: Local Tuya-to-MQTT bridge for
+  heated bedding and curtains
+- **[zest](https://github.com/shields/zest)**: Check and apply Zigbee2MQTT
+  device settings from a file
+- **[zota](https://github.com/shields/zota)**: Paced, verified firmware updates
+  for Zigbee2MQTT devices
 
 ## Enhanced forks
 
 - **[airgradient_esphome](https://github.com/shields/airgradient_esphome)**:
   AirGradient config with dewpoint sensor and display
-- **[git-appraise](https://github.com/shields/git-appraise)**: Distributed,
-  in-repo code review for Git; my maintained fork of
-  [google/git-appraise](https://github.com/google/git-appraise)
+- **[instant-meshes](https://github.com/shields/instant-meshes)**: Instant
+  Meshes remesher with STL import and Apple Silicon support
